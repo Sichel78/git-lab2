@@ -1,1 +1,5 @@
+HEAD
 Kurs: DevOps
+Autor: Jakub Sichelski
+Kurs: Technologie DevOps
+feature/info
